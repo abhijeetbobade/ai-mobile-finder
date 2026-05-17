@@ -1,0 +1,6 @@
+streamlit
+ollama
+pandas
+requests
+beautifulsoup4
+lxml
